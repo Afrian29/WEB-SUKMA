@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: desa-sukma-app
+    runtime: docker
+    plan: free
+    envVars:
+      - key: APP_KEY
+        generateValue: true
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: false
+      - key: APP_URL
+        sync: false # User needs to fill this with their Render URL
+      - key: DB_CONNECTION
+        value: mysql
+      # Tambahkan variabel database lainnya jika menggunakan database eksternal
+      # - key: DB_HOST
+      #   sync: false
+      # - key: DB_DATABASE
+      #   sync: false
+      # - key: DB_USERNAME
+      #   sync: false
+      # - key: DB_PASSWORD
+      #   sync: false
